@@ -13,9 +13,10 @@
 - For any python code, always use the `./claude/skills/python-pep8-comments` agent skill.
 - Use all the tools defined in `./environment.yml` as the main unique tech stack for this project.
     - For example, if using some technical indicator, use the `pandas-ta-classic` library defined in `./environment.yml` (if such technical indicator is available there).
+    - For example, if `mplfinance` is required for plotting financial charts, it should be used as defined in `./environment.yml`.
 - If any additional tools or libraries are required beyond those defined in `./environment.yml`, they should be first explicitly asked and justified for installation approval, then documented in `./environment.yml`.
     - For example, if a technical indicator library is required that is not available in `./environment.yml`, it should be requested and approved before installation.
-
+    
 ## Development workflow
 
 - The `common/` directory is a small shared Python package for the sandbox scripts. `pyproject.toml` is the file that makes it installable, so any script, notebook or strategy can run import common no matter which folder it's in.
