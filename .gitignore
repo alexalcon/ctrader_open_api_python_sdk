@@ -44,3 +44,6 @@ notebooks/strategies/
 data/*
 !data/.gitkeep
 *.csv
+
+# chart images directories
+*charts/
