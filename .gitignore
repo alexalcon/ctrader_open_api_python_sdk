@@ -43,3 +43,4 @@ notebooks/strategies/
 # local data dumps (ticks, trendbars, csv exports)
 data/*
 !data/.gitkeep
+*.csv
