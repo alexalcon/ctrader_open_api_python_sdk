@@ -6,7 +6,7 @@
 - This project is intended for educational purposes and experimentation with the cTrader Open API using Python.
 - This project is not intended for production use or financial advice.
 - This project focuses on learning and experimenting with algorithmic trading strategies using the cTrader Open API and Python.
-- This core objective of this project is to evaluate and gather knowledge and experience in using the cTrader Open API with Python, then applying and implementing the core ideas developed into real world algorithmic trading systems.
+- The core objective of this project is to evaluate and gather knowledge and experience in using the cTrader Open API with Python, then applying and implementing the core ideas developed into real world algorithmic trading systems.
 
 ## Code style guidelines
 
