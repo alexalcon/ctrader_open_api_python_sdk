@@ -37,9 +37,7 @@ logs/
 
 # directories that are not needed for the project 
 api_setup/
-notes/strategies/
-notes/backtesting_docs/
-notebooks/strategies/
+notes/
 
 # local data dumps (ticks, trendbars, csv exports)
 data/*
